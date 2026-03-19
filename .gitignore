@@ -1,0 +1,26 @@
+# Entornos virtuales
+venv/
+env/
+.env
+.venv/
+
+# Caché de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Datos del proyecto y Base de Datos Vectorial
+# ¡CRÍTICO! Evita subir activos confidenciales a GitHub
+chroma_db_data/
+uploaded_assets/
+
+# Archivos del sistema operativo (Mac/Windows)
+.DS_Store
+Thumbs.db
+
+# Configuración de IDEs (VSCode, PyCharm)
+.vscode/
+.idea/
+
+# Streamlit
+.streamlit/
